@@ -32,8 +32,32 @@
 
   <main>
     <section class="container py-5">
-      <h1>Juego</h1>
-      <p>Juego en preparación.</p>
+      <h1>¿Quién la hizo?</h1>
+      <p class="lead">Una trivia sobre el op art y el arte cinético. Leé cada pregunta y elegí una de las cuatro opciones. Al final vas a ver tu puntaje.</p>
+
+      <div id="trivia" class="trivia">
+        <!-- Pantalla de inicio -->
+        <div id="pantalla-inicio">
+          <p>Son 8 preguntas elegidas al azar. Cada respuesta correcta suma 1 punto.</p>
+          <button id="boton-empezar" class="btn btn-op" type="button">Empezar</button>
+        </div>
+
+        <!-- Pantalla de pregunta: el contenido lo completa JavaScript -->
+        <div id="pantalla-pregunta">
+          <p id="progreso" class="trivia-progreso"></p>
+          <h2 id="texto-pregunta" class="trivia-pregunta">Pregunta</h2>
+          <div id="opciones" class="trivia-opciones"></div>
+          <p id="mensaje" class="trivia-mensaje" aria-live="polite"></p>
+          <button id="boton-siguiente" class="btn btn-op" type="button">Siguiente</button>
+        </div>
+
+        <!-- Pantalla de resultado -->
+        <div id="pantalla-resultado">
+          <h2>Resultado</h2>
+          <p id="texto-resultado" class="trivia-resultado" aria-live="polite"></p>
+          <button id="boton-reiniciar" class="btn btn-op" type="button">Jugar de nuevo</button>
+        </div>
+      </div>
     </section>
   </main>
 
