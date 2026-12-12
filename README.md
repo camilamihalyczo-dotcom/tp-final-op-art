@@ -19,7 +19,7 @@ Sitio web sobre el op art (arte óptico) y el arte cinético: sus artistas, obra
 
 - **Galería** _(pendiente)_
 - **Formulario de contacto** con validación en JavaScript _(pendiente)_
-- **Juego** _(pendiente)_
+- **Juego "¿Quién la hizo?":** trivia de 8 preguntas al azar sobre artistas y obras, con puntaje, corrección inmediata y opción de jugar de nuevo
 - **Archivo de obras** con datos de la API _(pendiente)_
 
 ## Uso de Inteligencia Artificial
